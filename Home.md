@@ -8,94 +8,103 @@
 #### 6.[个人号发送消息](#个人号发送消息)
 #### 7.[指定自由人发送消息](#指定自由人发送消息)
 #### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
-#### 1.[发送消息](#发送消息)[](#)
-#### 2.[个人号发送消息](#个人号发送消息)
-#### 3.[发送聊天消息给自己](#发送聊天消息给自己)
-#### 4.[上传微信号关注的公众号列表](#上传微信号关注的公众号列表)
-#### 5.[关注微信公众号](#关注微信公众号)
-#### 6.[个人号发送消息](#个人号发送消息)
-#### 7.[指定自由人发送消息](#指定自由人发送消息)
-#### 8.[潜行号发送群消息](#潜行号发送群消息)
-#### 9.[](#)打包群发-经由群主
-#### 10.[](#)打包群发
-#### 11.[](#)
-#### 12.[](#)
+#### 9.[打包群发-经由群主](#打包群发-经由群主)
+#### 10.[打包群发](#打包群发)
+#### 11.[修改群公告](#修改群公告)
+#### 12.[批量修改群公告](#批量修改群公告)
+#### 13.[由Slave发送群公告](#由Slave发送群公告)
+#### 14.[批量由Slave发送群公告](#批量由Slave发送群公告)
+#### 15.[修改机器人在群内昵称](#修改机器人在群内昵称)
+#### 16.[修改群名称](#修改群名称)
+#### 17.[踢人，会过滤踢可用机器人的请求](#踢人，会过滤踢可用机器人的请求)
+#### 18.[批量踢人，不会过滤踢可用机器人的请求](#批量踢人，不会过滤踢可用机器人的请求)
+#### 19.[转让群主](#转让群主)
+#### 20.[群内提示](#群内提示)
+#### 21.[群状态查询](#群状态查询)
+#### 22.[群状态查询](#群状态查询)
+#### 23.[取消群管理](#取消群管理)
+#### 24.[释放群内个人号](#释放群内个人号)
+#### 25.[获取群信息](#获取群信息)
+#### 26.[获取群二维码](#获取群二维码)
+#### 27.[停用群二维码](#停用群二维码)
+#### 28.[获取群名称](#获取群名称)
+#### 29.[获取群成员数](#获取群成员数)
+#### 30.[获取用户信息](#获取用户信息)
+#### 31.[获取群维度的用户信息](#获取群维度的用户信息)
+#### 32.[获取用户在群中的信息](#获取用户在群中的信息)
+#### 33.[申请x-robot](#申请x-robot)
+#### 34.[解雇机器人](#解雇机器人)
+#### 35.[启动群](#启动群)
+#### 36.[查询机器人ip列表](#查询机器人ip列表)
+#### 37.[批量查询可达性](#批量查询可达性)
+#### 38.[清理X机器人好友列表](#清理X机器人好友列表)
+#### 39.[根据群名片段模糊匹配群](#根据群名片段模糊匹配群)
+#### 40.[获取好友信息列表](#获取好友信息列表)
+#### 41.[强制更新群二维码信息](#强制更新群二维码信息)
+#### 42.[邀请人入群](#邀请人入群)
+#### 43.[同意好友申请](#同意好友申请)
+#### 44.[根据username获取机器人基本信息](#根据username获取机器人基本信息)
+#### 45.[目标群开启邀请验证](#目标群开启邀请验证)
+#### 46.[目标群关闭邀请验证](#目标群关闭邀请验证)
+#### 47.[为好友打标签](#为好友打标签)
+#### 48.[删除好友标签](#删除好友标签)
+#### 49.[更新设备特化类型的配置](#更新设备特化类型的配置)
+#### 50.[更新设备的配置](#更新设备的配置)
+#### 51.[新增设备的配置](#新增设备的配置)
+#### 52.[查询机器人好友数量](#查询机器人好友数量)
+#### 53.[查询群的Master机器人](#查询群的Master机器人)
+#### 54.[添加黑名单](#添加黑名单)
+#### 55.[添加全局黑名单-永久](#添加全局黑名单-永久)
+#### 56.[添加全局黑名单-临时](#添加全局黑名单-临时)
+#### 57.[移除全局黑名单](#移除全局黑名单)
+#### 58.[添加全局昵称黑名单](#添加全局昵称黑名单)
+#### 59.[移除全局昵称黑名单](#移除全局昵称黑名单)
+#### 60.[添加全局消息内容正则黑名单](#添加全局消息内容正则黑名单)
+#### 61.[移除全局消息内容正则黑名单](#移除全局消息内容正则黑名单)
+#### 62.[添加全局图片MD5黑名单](#添加全局图片MD5黑名单)
+#### 63.[移除全局图片MD5黑名单](#移除全局图片MD5黑名单)
+#### 64.[添加名片昵称黑名单](#添加名片昵称黑名单)
+#### 65.[移除名片昵称黑名单](#移除名片昵称黑名单)
+#### 66.[添加全局username白名单](#添加全局username白名单)
+#### 67.[移除全局username白名单](#移除全局username白名单)
+#### 68.[换机器人到默认集群](#换机器人到默认集群)
+#### 69.[机器人负载](#机器人负载)
+#### 70.[直播允许负载](#直播允许负载)
+#### 71.[群自我修复](#群自我修复)
+#### 72.[多群自我修复](#多群自我修复)
+#### 73.[发送普通朋友圈](#发送普通朋友圈)
+#### 74.[批量发送普通朋友圈](#批量发送普通朋友圈)
+#### 75.[关注微信公众号](#关注微信公众号)
+#### 76.[个人号发送消息](#个人号发送消息)
+#### 77.[指定自由人发送消息](#指定自由人发送消息)
+#### 78.[潜行号发送群消息](#潜行号发送群消息)
+#### 79.[发送卡片](#发送卡片)
+#### 80.[发送卡片(不带packageId)](#发送卡片(不带packageId))
+#### 81.[查询好友，昵称模糊匹配](#查询好友，昵称模糊匹配)
+#### 82.[删除好友](#删除好友)
+#### 83.[判断是否为好友](#判断是否为好友)
+#### 84.[判断是否全部为好友](#判断是否全部为好友)
+#### 85.[存在好友关系的机器人](#存在好友关系的机器人)
+#### 86.[回收群](#回收群)
+#### 87.[账号相关的x机器人](#账号相关的x机器人)
+#### 88.[封禁, 将该节点的状态置为封禁（下线）](#封禁, 将该节点的状态置为封禁（下线）)
+#### 89.[封禁加原因](#封禁加原因)
+#### 90.[封禁加封禁操作人](#封禁加封禁操作人)
+#### 91.[发布报警内容](#发布报警内容)
+#### 92.[更新多个二维码](#更新多个二维码)
+#### 93.[更新二维码](#更新二维码)
+#### 94.[添加群内管理员](#添加群内管理员)
+#### 95.[移除群内管理员](#移除群内管理员)
+#### 96.[查询群内管理员列表](#查询群内管理员列表)
+#### 97.[查询多群内管理员列表](#查询多群内管理员列表)
+#### 98.[查询群内slave管理员列表](#查询群内slave管理员列表)
+#### 99.[修改昵称](#修改昵称)
+#### 100.[修改头像](#修改头像)
+#### 101.[修改签名](#修改签名)
+#### 102.[好友验证](#好友验证)
+#### 103.[两百人群发文本](#两百人群发文本)
+#### 104.[两百人群发图片](#两百人群发图片)
+#### 105.[两百人群发语音](#两百人群发语音)
 ……
 
 ------
@@ -635,48 +644,7 @@ sunChat为空或无效，"Error: sunChat obj."
 * 正常
 * 异常
 
-## 11.打包群发-经由群主
-```
-用途：打包群发-经由群主
-```
-#### Http调用 
-
-地址 `batchSendViaMaster`
-
-参数 
-```
-{    
-        "sunChatList": [{
-	           "weChatMsgType": 1,
-	           "content": "@昆仑山上一根草 @mei @回味过去 @崔丽萍 @冰糖葫芦 @苏子魁 @丹菊 @巍 @猫猫  刚刚进来的家长，请按以上要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
-	          "addressList": ["5162147909@chatroom"],
-	          "addressType": 1
-                    }],
-        "packageId": 1936
-}
-```
-#### Dubbo调用
-
-方法 `SunApiResponse batchSendViaMaster(List<SunChat> sunChatList, Long packageId)`
-
-参数
-```
-{    
-        "sunChatList": [{
-	           "weChatMsgType": 1,
-	           "content": "@昆仑山上一根草 @mei @回味过去 @崔丽萍 @冰糖葫芦 @苏子魁 @丹菊 @巍 @猫猫  刚刚进来的家长，请按以上要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
-	          "addressList": ["5162147909@chatroom"],
-	          "addressType": 1
-                    }],
-        "packageId": 1936
-}
-```
-返回值 
-
-* 正常
-* 异常
-
-## 12.修改群公告
+## 修改群公告
 ```
 用途：修改指定群列表中各群公告
 ```
@@ -711,7 +679,7 @@ sunChat为空或无效，"Error: sunChat obj."
   （2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
-## 13.批量修改群公告
+## 批量修改群公告
 ```
 用途：批量修改指定群列表中各群公告
 ```
@@ -734,12 +702,14 @@ sunChat为空或无效，"Error: sunChat obj."
 #### Dubbo调用
 方法 `SunApiResponse batchAlterChatroomNotice(String content, List<String> chatroomList, Long packageId)`
 参数
+
 | 名称        | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: | :-----:|:-----:|
 | content | 是 | String|群公告内容|
 | chatroomList | 是 | String |群队列|
 | packageId  | 是  | Long |用于显示任务发送的id|
 ```
+
 {
   "content": "进来的家长，请按要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
   "addressList": [
@@ -759,7 +729,7 @@ sunChat为空或无效，"Error: sunChat obj."
   （2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
-## 14.由Slave发送群公告
+## 由Slave发送群公告
 ```
 说明:由Slave机器人发送群公告到指定的群列表
 
@@ -803,7 +773,7 @@ sunChat为空或无效，"Error: sunChat obj."
    （2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
-## 15.批量由Slave发送群公告
+## 批量由Slave发送群公告
 ```
 批量由Slave发送群公告到指定的群列表
 
@@ -843,7 +813,7 @@ sunChat为空或无效，"Error: sunChat obj."
 * 正常
 * 异常
 
-## 16.修改机器人在群内昵称
+## 修改机器人在群内昵称
 ```
 用途：修改机器人在群内昵称
   第一个是master的新昵称，第二个是slave的新昵称（也可以不修改slave）
@@ -870,6 +840,7 @@ sunChat为空或无效，"Error: sunChat obj."
 | ----------- |:-------------: | -----:|-----:|
 | names | 是 | String|昵称（master或slave）|
 | chatroomList | 是 | String |群列表|
+
 ```
 {    
      "names":["郑老师","冯老师"],
@@ -888,7 +859,7 @@ name或chatroomList为空 ,result[{"code":-1,"msg":"Empty param."}]
 ```
 
 
-## 17.修改群名称
+## 修改群名称
 ```
 用途：修改指定群列表的群名称（Emoji替换为2个汉字）
 ```
@@ -935,7 +906,7 @@ result[{"code":-1,"msg":"Error: name."}]
         
 ```
 
-## 18.踢人，会过滤踢可用机器人的请求
+## 踢人，会过滤踢可用机器人的请求
 ```
 用途：踢人，仅踢非机器人或非可用机器人
 ```
@@ -979,7 +950,7 @@ chatroom里面找不到群主      result[{"code":-1,"msg":"Can't find chatroom.
 这个群里的群主可能不是机器人或这不是线上机器人的状态 result[{"code":-1,"msg":"Roomowner isn't an available robot."}]
 ```
 
-## 19.批量踢人，不会过滤踢可用机器人的请求
+## 批量踢人，不会过滤踢可用机器人的请求
 ```
 用途：批量踢人，不会过滤踢可用机器人的请求，可用机器人也踢
 ```
@@ -1016,7 +987,7 @@ chatroom为空         result[{"code":-1,"msg":"Can't find chatroom."}]
 result[{"code":-1,"msg":"Roomowner isn\u0027t an available robot."}]
 ```
 
-## 20.转让群主
+## 转让群主
 ```
 用途：更换目标群的群主，机器人将群主身份转让给目标人
 ```
@@ -1032,11 +1003,13 @@ result[{"code":-1,"msg":"Roomowner isn\u0027t an available robot."}]
 #### Dubbo调用
 方法 `SunApiResponse transferOwner(String username, String chatroom)`
 参数
+
 |名称      |必填    |类型    |说明    |
 |:-------:|:------:|:-----:|:-----:|
 |username |是      |String |要转让给的目标人的username|
 |chatroom |是      |String |String|要转让的目标群|
 ```
+
 {    
         "username":"wxid_70u2tnmo0yx122",
         "chatroom":"8560353577@chatroom"
@@ -1053,7 +1026,7 @@ result[{"code":0,"msg":"success","data":1}]
 username为空 或 chatroom为空  
 result[{"code":-1,"msg":"parm Error"}]
 ```
-## 21.管理群
+## 管理群
 ```
 用途：进行群管理,目标群要被被U群(unit是U群的管理账号)管理。过程是首先判断chatroom和unit是否有效,还有频率控制器控制 manage方法的调用频率，在45秒之内的再次mannage请求会被忽略。判断xLogicId机器人是否存在，存在后拉一个Master机器人入群，在群内能被管理，存在Master不存在Slave机器人的情况下， 为目标群拉入一个Slave机器人。
 ```
@@ -1097,7 +1070,7 @@ result[{"code":-1,"msg":"parm Error"}]
 xLogicId不能为空或者角色类型不是X机器人角色，否则
 result[{"code":-1,"msg":"x 机器人不存在"}] 
 ```
-## 22.群内提示
+## 群内提示
 ```
 用途:由x机器人向目标群内发送群内提示
 ```
@@ -1114,11 +1087,13 @@ result[{"code":-1,"msg":"x 机器人不存在"}]
 #### Dubbo调用
 方法 `SunApiResponse prompt(String chatroom, Integer xLogicId, String content)`
 参数
+
 | 名称    | 必填           | 类型  | 说明   |
 | :------- :|:-------------: | :-----:|:-----:|
 | chatroom | 是 | String|目标群|
 | xLogicId | 是 | Integer |群中x机器人|
 | content | 是 | String |提示中的内容|
+
 ``` 
 {    
     "prompt":"10338137528@chatroom",
@@ -1137,7 +1112,7 @@ result[{"code":0,"msg":"success"}]
 chatroom和unit要有效，content不为空、以“@chatroom”结尾,content不为空
 result[{"code":-1,"msg":"parm Error"}]
 ```
-## 23.群状态查询
+## 群状态查询
 ```
 用途：群状态查询,是否有Master或slave管理该群，返回群的状态映射Map<String, Integer>
 群号，和群状态
@@ -1155,9 +1130,11 @@ result[{"code":-1,"msg":"parm Error"}]
 #### Dubbo调用
 方法 `SunApiResponse status(List<String> chatroomList)`
 参数
+
 | 名称        | 必填           | 类型  | 说明   |
 |:-------------:|:-------------:|:-----:|:-----:|
 | chatroomList | 是 | String|要查询的群列表|
+
 ```
 {       
     "chatroomList": ["5162147909@chatroom","5162147945@chatroom"]
@@ -1178,7 +1155,7 @@ result[{"code":-1,"msg":"parm Error"}]
 ```
 * 异常
 
-## 24.群状态查询
+## 群状态查询
 ```
 用途：群状态查询
 ```
@@ -1208,7 +1185,7 @@ result[{"code":-1,"msg":"parm Error"}]
 * 异常
 
 
-## 25.取消管理
+## 取消群管理
 ```
 用途：取消指定群的管理，查出本群中的所有机器人，然后都退群
 ```
@@ -1237,7 +1214,7 @@ result[{"code":-1,"msg":"parm Error"}]
 * 正常
 * 异常
 
-## 26.释放群内个人号
+## 释放群内个人号
 ```
 说明：释放群内个人号,取消指定群的管理，查出本群中的所有个人号机器人，然后都退群
 ```
@@ -1276,8 +1253,7 @@ result[{"code":-1,"msg":"parm Error"}]
 * 正常
 * 异常
 
---------
-## 27.获取群信息
+## 获取群信息
 ```
 用途：获取群信息
 ```
@@ -1288,10 +1264,11 @@ result[{"code":-1,"msg":"parm Error"}]
 参数 
 #### Dubbo调用
 
-方法 ` SunApiResponse queryChatroomInfo(List<String> chatroomList, QueryCondition condition);
+方法
+` SunApiResponse queryChatroomInfo(List<String> chatroomList, QueryCondition condition);
 `
-
 参数
+
 | 名称        | 必填           | 类型  | 说明   |
 | ----------- |:-------------: | -----:|-----:|
 | chatroomList | 是 | String|要转让给的目标人的username|
@@ -1305,7 +1282,7 @@ result[{"code":-1,"msg":"parm Error"}]
 chatroomList为空，"Empty chatroom list."
 ```
 
-## 28.获取群二维码
+## 获取群二维码
 ```
 用途：获得目标群的二维码 返回Map<String, ChatroomQrcode>.
 ```
@@ -1356,7 +1333,7 @@ result[{"code":0,"msg":"success",
 * 异常
 
 
-## 29.停用群二维码
+## 停用群二维码
 ```
 用途：停用目标群的二维码
 ```
@@ -1387,7 +1364,7 @@ result[{"code":0,"msg":"success",
 * 异常
 
 
-## 30.获取群名称
+## 获取群名称
 ```
 用途：根据群号，获得指定群的群名称
 ```
@@ -1431,7 +1408,7 @@ result[
 ```
 * 异常
 
-## 31.获取群成员数
+## 获取群成员数
 ```
 用途：获取指定群的群成员数
 ```
@@ -1472,7 +1449,7 @@ result[
 ```
 * 异常
 
-## 32.获取用户信息
+## 获取用户信息
 ```
 用途：获取指定用户信息
 ```
@@ -1517,7 +1494,7 @@ result[
 * 异常
 
 
-## 33.获取群维度的用户信息
+## 获取群维度的用户信息
 ```
 用途：获取目标用户在指定群中的关系，群-微信号-在群内的昵称
 ```
@@ -1585,7 +1562,7 @@ result[
 * 异常
 
 
-## 34.获取用户在群中的信息
+## 获取用户在群中的信息
 ```
 用途：查找目标微信号在目标群中的信息，返回微信所在群名称-微信号-和微信在此群的昵称。
 ```
@@ -1681,7 +1658,7 @@ result[
 ```
 * 异常
 
-## 35.申请x-robot
+## 申请x-robot
 ```
 用途：申请n个X机器人     @param n 申请数目
                       @return List<SunDevice>  申请成功后的n个X机器人列表
@@ -1711,7 +1688,7 @@ result[
 * 正常
 * 异常
 
-## 37.解雇机器人
+## 解雇机器人
 ```
 用途：将目标群里的目标机器人解雇，设配分配状态改为STATUS_UNMANAGE，可能会分配一个新的slave
 ```
@@ -1740,7 +1717,7 @@ result[
 * 正常
 * 异常
 
-## 39. 启动群
+## 启动群
 ```
 用途：自动建一个 , 在群池中选则一个负载低的群
 ```
@@ -1763,9 +1740,9 @@ stuff 启动群需要的物料
 * 正常
 * 异常
 
-## 40.查询机器人ip列表
+## 查询机器人ip列表
 ```
-用途：查询机所有机器人除去ip为空的ip列表
+用途：查询所有机器人除去ip为空的ip列表
 ```
 #### Http调用 
 
@@ -1779,7 +1756,7 @@ stuff 启动群需要的物料
 * 正常
 * 异常
 
-## 43.批量查询可达性 (可达, 即有x机器人为好友)
+## 批量查询可达性 (可达, 即有x机器人为好友)
 ```
 用途：查询usernameList目标用户中和x机器人是好友关系的用户
        @param usernameList 目标用户
@@ -1808,7 +1785,7 @@ stuff 启动群需要的物料
 * 正常
 * 异常
 
-## 44.清理X机器人好友列表
+## 清理X机器人好友列表
 ```
 用途：清除x机器人的好友列表，usernameList是要需要删除的用户名列表，即要删除的x机器人列表
 ```
@@ -1837,7 +1814,7 @@ stuff 启动群需要的物料
 * 正常
 * 异常
 
-## 45.根据群名片段模糊匹配群
+## 根据群名片段模糊匹配群
 ```
 用途：根据群名片段模糊匹配群，分页显示出来
      找到分页信息pageDto不为空的，否则就new一个分页信息，目的找到有效的分页信息 
@@ -1856,18 +1833,21 @@ stuff 启动群需要的物料
 #### Dubbo调用
 
 方法 `SunApiResponseWithPage getChatroomByNameLike(String nameLike, PageDto pageDto)`
+
 |名称      |必填    |类型    |说明    |
 |:-------:|:------:|:-----:|:-----:|
 |nameLike |是      |String |群名    |
 |pageDto  |否      |PageDto|分页信息|
 
 pageDto的参数说明：如果pageDto为空，默认设置两项，当前页页码为1，pageSize为20
+
 |名称      |必填    |类型    |说明    |
 |:-------:|:------:|:-----:|:-----:|
 |count    |否      |Integer |满足条件的数据量|
 |curPageCount  |否      |Integer|当前页返回的数据量|
 |pageNum    |否     |Integer |当前页页码, 页码从 1 开始|
 |pageSize  |否      |Integer|每页条数|
+
 参数
 ```
 {   
@@ -1886,7 +1866,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 1.pageDto要有效，即pageNum大于0，pageSize大于0，否则"分页信息有误"
 ```
 
-## 46.获取好友信息列表
+## 获取好友信息列表
 ```
 用途：获取好友信息列表 
 ```
@@ -1909,6 +1889,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 #### Dubbo调用
 
 方法 `SunApiResponseWithPage searchFriendInfo(String aliasOrUsername, String nickname, PageDto pageDto)`
+
 |名称      |必填    |类型    |说明    |
 |:-------:|:------:|:-----:|:-----:|
 |aliasOrUsername    |是      |String |微信号或微信id|
@@ -1961,7 +1942,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 1.pageDto要有效，即pageNum大于0，pageSize大于0，否则"分页信息有误"
 ```
 
-## 49.强制更新群二维码信息
+## 强制更新群二维码信息
 ```
 用途：机器人获取二维码的过程很慢，因此需要限制批量
 ```
@@ -1991,7 +1972,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 * 异常
 
 
-## 55.邀请人入群
+## 邀请人入群
 ```
 用途：目标机器人邀请目标用户，进入指定群。判断群字段和邀请的用户列表是否为空，查群中成员列表。将邀请人列表中已经在群中的用户移除，只邀请不在本群中的人。
 ```
@@ -2028,7 +2009,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 * 正常
 * 异常
 
-## 56.同意好友申请
+## 同意好友申请
 ```
 用途：目标机器人目标用户username存在添加好友请求且未过期则下发同意加好友任务，否则返回错误
 ```
@@ -2067,7 +2048,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若最新请求时间超过五天请求则无效，result[{"code":-1,"msg":"No valid friend request from username [" + username + "] to logic [" + logicId + "]."}]
 ```
 
-## 57.根据username获取机器人基本信息
+## 根据username获取机器人基本信息
 ```
 用途：根据username获取机器人基本信息，返回机器人信息或空
 ```
@@ -2101,7 +2082,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若没有此机器人，result[{"code":-1,"msg":"No related robot."}]
 ```
 
-## 58.目标群开启邀请验证
+## 目标群开启邀请验证
 ```
 用途：让目标群开启邀请验证
 ```
@@ -2134,7 +2115,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若chatroom为空，result[{"code":-1,"msg":"Empty chatroomname."}]
 ```
 
-## 59.目标群关闭邀请验证
+## 目标群关闭邀请验证
 ```
 用途：让目标群关闭邀请验证
 ```
@@ -2167,7 +2148,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若chatroom为空，result[{"code":-1,"msg":"Empty chatroomname."}]
 ```
 
-## 60.为好友打标签
+## 为好友打标签
 ```
 用途：为好友打标签，根据logicId查 好友列表和usernameList的交集，然后打标签。
 ```
@@ -2205,7 +2186,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若是usernameList为空，result[{"code":-1,"msg":"Empty username list."}]
 若标签为空，result[{"code":-1,"msg":"Empty labelName."}]
 ```
-## 61.删除好友标签
+## 删除好友标签
 ```
 用途：删除好友标签，根据logicId查 好友列表和usernameList的交集，然后删除标签。
 ```
@@ -2244,7 +2225,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 若是usernameList为空，result[{"code":-1,"msg":"Empty username list."}]
 若标签为空，result[{"code":-1,"msg":"Empty labelName."}]
 ```
-## 62.更新设备特化类型的配置
+## 更新设备特化类型的配置
 ```
 用途：根据机器人的类型去更新设备配置，根据指定specialized和新增DeviceConf参数，创建新的配置信息，后将所有指定类型的机器人全部更新配置。
 ```
@@ -2275,7 +2256,7 @@ return list of {@link com.baijia.storm.sun.api.common.model.SunWeChatroom
 specialized不在定义的机器人类型zhong
 ```
 
-## 63.更新设备的配置
+## 更新设备的配置
 ```
 用途：更新全部机器人设备的配置，更改配置信息，后将所有的机器人全部更新配置。
 ```
@@ -2303,7 +2284,7 @@ specialized不在定义的机器人类型zhong
  logicId为空，"Invalid logicId."
  ```
 
-## 64.新增设备的配置
+## 新增设备的配置
 ```
 用途：：新增机器人设备的配置，插入配置信息表，同步所有的机器人此配置。
 ```
@@ -2331,7 +2312,7 @@ specialized不在定义的机器人类型zhong
  logicId为空，"Invalid logicId."
  ```
 
-## 65.查询机器人好友数量
+## 查询机器人好友数量
 ```
 用途：根据指定的机器人列表logicIdList，查询每个机器人拥有的好友数量。
 ```
@@ -2372,7 +2353,7 @@ result[
 * 正常
 * 异常
 
-## 66.查询群的Master机器人
+## 查询群的Master机器人
 ```
 用途：根据群名查出此群的Master机器人
 ```
@@ -2415,7 +2396,7 @@ result[
 如果此群没有Master机器人，若标签为空，result[{"code":-1,"msg":"No robot has relation with this chatroom."}]
 ```
 
-## 67.添加黑名单
+## 添加黑名单
 ```
 用途：将usernameList里并不是机器人用户加入到黑名单中。（根据unit查可用的机器人，获得机器人对应的簇，将簇和要拉黑名单插入黑名单表中。）
 ```
@@ -2449,7 +2430,7 @@ usernameList为空，Empty username list.
 ```
 
 
-## 68.添加全局黑名单-永久
+## 添加全局黑名单-永久
 ```
 说明：现将usernameList中移除白名单所含的`AmAdminPo`，再移除机器人，所剩的usernames加入全局黑名单。（簇为-1）
 ```
@@ -2481,7 +2462,7 @@ usernameList为空，Empty username list.
 usernameList 为空，"Empty username list."
 ```
 
-## 69.添加全局黑名单-临时
+## 添加全局黑名单-临时
 ```
 用途：与上面的添加全局黑名单-永久除临时永久类型不一样，其它作用流程一样
 ```
@@ -2513,7 +2494,7 @@ usernameList 为空，"Empty username list."
 usernameList 为空，"Empty username list."
 ```
 
-## 70.移除全局黑名单
+## 移除全局黑名单
 ```
 用途：将usernameList移除黑名单。
 ```
@@ -2553,7 +2534,7 @@ result[
 usernameList 为空，"Empty username list."
 ```
 
-## 71.添加全局昵称黑名单
+## 添加全局昵称黑名单
 ```
 用途：将非法的昵称列表添加到全局昵称黑名单中，不可以在使用。
 ```
@@ -2593,7 +2574,7 @@ result[
 nicknameList 为空，"Empty nickname list."
 ```
 
-## 72.移除全局昵称黑名单
+## 移除全局昵称黑名单
 ```
 用途：将想要从黑名单的昵称中移除的nicknameList移除继续使用。
 ```
@@ -2632,7 +2613,7 @@ result[
 nicknameList 为空，"Empty nickname list."
 ```
 
-## 73.添加全局消息内容正则黑名单
+## 添加全局消息内容正则黑名单
 ```
 用途：添加全局消息内容到正则黑名单
 ```
@@ -2671,7 +2652,7 @@ result[
 content 为空，"Empty block msg regex."."
 ```
 
-## 74.移除全局消息内容正则黑名单
+## 移除全局消息内容正则黑名单
 ```
 用途：将此全局消息内容从正则黑名单移除
 ```
@@ -2710,7 +2691,7 @@ result[
 content 为空，"Empty block msg regex."."
 ```
 
-## 75.添加全局图片MD5黑名单
+## 添加全局图片MD5黑名单
 ```
 用途：
 ```
@@ -2749,7 +2730,7 @@ result[
 ```
 content 为空，"Empty block img md5."."
 ```
-## 76.移除全局图片MD5黑名单
+## 移除全局图片MD5黑名单
 ```
 用途：将在黑名单中全局图片MD从黑名单中移除
 ```
@@ -2790,7 +2771,7 @@ result[
 content 为空，"Empty block img md5."
 ```
 
-## 77.添加名片昵称黑名单
+## 添加名片昵称黑名单
 ```
 用途：添加名片昵称到黑明单
 ```
@@ -2832,7 +2813,7 @@ result[
 content 为空，"Empty block contact card name regex."."
 ```
 
-## 78.移除名片昵称黑名单
+## 移除名片昵称黑名单
 ```
 用途：将黑名单中指定的额名片昵称从黑名单中移除
 ```
@@ -2873,7 +2854,7 @@ result[
 content 为空，"Empty block contact card name regex."."
 ```
 
-## 79.添加全局username白名单
+## 添加全局username白名单
 ```
 用途：将指定的username加入全局白名单
 ```
@@ -2916,7 +2897,7 @@ usernameList 为空，"Empth usernameList is"
 ```
 
 
-## 80.移除全局username白名单
+## 移除全局username白名单
 ```
 用途：将白名单上username从白名单上移除
 ```
@@ -2957,7 +2938,7 @@ result[
 usernameList 为空，"Empth usernameList is"
 ```
  
-## 81.换机器人到默认集群
+## 换机器人到默认集群
 ```
 用途：将群内拉粉的机器人换成同簇的masterslave。根据chatroom查到的masterLogicId不为空或不是拉分集群机器人，就返回"Can not replace to normal cluster."
 查询群内slave不为空时，取消slave管理关系，并退群。
@@ -2991,7 +2972,7 @@ usernameList 为空，"Empth usernameList is"
 
 ```
 
-## 82.机器人负载
+## 机器人负载
 ```
 用途：查询指定群的slave机器人的负载量
 ```
@@ -3017,7 +2998,7 @@ usernameList 为空，"Empth usernameList is"
 * 正常
 * 异常
 
-## 83.直播允许负载
+## 直播允许负载
 ```
 用途：查询直播的允许负数（如果缓存中没查到那就用defaultLiveLoad的值6）
 ```
@@ -3079,7 +3060,7 @@ chatroomList为空,"Empty chatroom list."
 
 ```
 
-## 85.多群自我修复
+## 多群自我修复
 ```
 用途：指定多群内机器人的master和slave个数保证在正常情况中，调用此接指定的所有群就恢复正常状态。
 ```
@@ -3105,7 +3086,7 @@ chatroomList为空,"Empty chatroom list."
 * 正常
 * 异常
 
-## 87.发送普通朋友圈
+## 发送普通朋友圈
 ```
 用途：指定logicId机器人发送内容为desc和图片的朋友圈。
 ```
@@ -3162,7 +3143,7 @@ logicId查到的设备为空，"No such logic id."
 logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 ```
 
-## 88.批量发送普通朋友圈
+## 批量发送普通朋友圈
 ```
 用途：批量指定logicId机器人发送内容为desc和图片的朋友圈。
 ```
@@ -3225,7 +3206,7 @@ logicId查到的设备为空，"No such logic id."
 logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 ```
 
-## 89.发送卡片
+## 发送卡片
 ```
 用途：朋友圈发送卡片
 ```
@@ -3246,9 +3227,9 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 * 正常
 * 异常
 
-## 90.发送卡片
+## 发送卡片(不带packageId)
 ```
-用途：发送
+用途：发送卡片
 ```
 #### Http调用 
 地址 `timeLineCard`
@@ -3268,7 +3249,7 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 * 正常
 * 异常
 
-## 91.查询好友，昵称模糊匹配
+## 查询好友，昵称模糊匹配
 ```
 用途：指定目标机器人logicId，根据昵称nickname模糊匹配查出好友
 ```
@@ -3298,7 +3279,7 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 logicId查到的设备为空，"No such logic id."
 ```
 
-## 92.删除好友
+## 删除好友
 ```
 用途：指定目标机器人logicId，删除微信号为username的好友
 ```
@@ -3330,7 +3311,7 @@ logicId查到的设备为空，"No such logic id."
 logicId查到的设备不是在线机器人状态，"Invalid status logic id."机器人LogicId
 ```
 
-## 93.判断是否为好友
+## 判断是否为好友
 ```
 用途：查询username是否为机器人LogicId的好友
 ```
@@ -3361,7 +3342,7 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."�
 logicId查到的设备为空，"No such logic id."
 ```
 
-## 94.判断是否全部为好友
+## 判断是否全部为好友
 ```
 用途:判断username是否为机器人列表中所有机器人的好友
 
@@ -3393,7 +3374,7 @@ logicId查到的设备为空，"No such logic id."
 usernameList和username为空，"robotnameList or username is empty"
 ```
 
-## 96.存在好友关系的机器人
+## 好友关系的机器人
 ```
 用途：从usernameList中查处与username存在好友关系的机器人，返回存在好友关系机器人的微信号列表
 ```
@@ -3422,7 +3403,7 @@ usernameList和username为空，"robotnameList or username is empty"
 * 异常
 
 
-## 97.回收群
+## 回收群
 ```
 用途：回收群号chatroom的群，将群放入群池中。先将群内监视机器人移除掉，确保群主在群内并且是有效的master。踢出不是机器人的群内成员，群主邀请是同簇的x机器人入群。
 ```
@@ -3452,7 +3433,7 @@ usernameList和username为空，"robotnameList or username is empty"
 没有管理该群的账号，"Can not put chatroom with account to pool."
 ```
 
-## 98.账号相关的x机器人（小助手）
+## 账号相关的x机器人（小助手）
 ```
 用途： 根据账户unit，查找与它相关的x机器人
 ```
@@ -3481,7 +3462,7 @@ usernameList和username为空，"robotnameList or username is empty"
 ```
 * 异常
 
-## 99.封禁, 将该节点的状态置为封禁（下线）
+## 封禁, 将该节点的状态置为封禁（下线）
 ```
 用途：将logicId的机器人置为封禁。reason为封禁的原因，manual为是否手动设置。过程是将获取logicId的机器人设备的状态不是BANNED_STATUS改为STATUS_BANED，将STATUS_MANAGED改为STATUS_UNMANAGE。如果logicId的机器人的类型slave,会进行群修复。插入这两条修改状态的数据，然后将修改影响的行数作为机器人下线接口的参数返回。
 ```
@@ -3516,7 +3497,7 @@ allocationRowsAffected
 logicId找到的设备为空，"No robot with this logic id."
 ```
 
-## 99.封禁, 将该机器人的状态置为封禁（下线)
+## 封禁加原因
 ```
 说明：与上面接口作用一样，只是参数多了一个封禁原因的参数。
 ```
@@ -3553,7 +3534,7 @@ allocationRowsAffected
 logicId找到的设备为空，"No robot with this logic id."
 ```
 
-## 100.封禁, 将该节点的状态置为封禁（下线)
+## 封禁加封禁操作人
 ```
 用途：与上面接口作用一样，只是参数多了一个封禁操作人的参数。
 ```
@@ -3593,7 +3574,7 @@ logicId找到的设备为空，"No robot with this logic id."
 ```
 
 
-## 102.报警内容
+## 发布报警内容
 ```
 用途：在在所有能报警的群里发布报警内容。
 ```
@@ -3621,7 +3602,7 @@ logicId找到的设备为空，"No robot with this logic id."
 
 
 
-## 103.更新二维码
+## 更新多个二维码
 ```
 用途：指定更新机器人列表的二维码
 ```
@@ -3647,7 +3628,7 @@ logicId找到的设备为空，"No robot with this logic id."
 * 正常
 * 异常
 
-## 104.更新二维码
+## 更新二维码
 ```
 用途：更新指定机器人的二维码
 ```
@@ -3677,7 +3658,7 @@ logicId找到的设备为空，则"No such logic id."
 
 ```
 
-## 106.添加群内管理员
+## 添加群内管理员
 ```
 用途：目标群中设置指定机器人作为管理员
 ```
@@ -3717,7 +3698,7 @@ username已经是管理员，"Already is admin."
 
 
 
-## 107.移除群内管理员
+## 移除群内管理员
 ```
 用途：移除指定群内指定的管理员
 ```
@@ -3750,7 +3731,7 @@ chatroom查出null，"No existed chatroom"
 username不是管理员，则"No admin with this username in room."
 ```
 
-## 108.查询群内管理员列表
+## 查询群内管理员列表
 ```
 用途：根据群id查询群内管理员列表
 ```
@@ -3783,7 +3764,7 @@ chatroom为空，"Empty chatroom." 返回空列表
 没有管理员，则"No existed chatroom"
 ```
 
-## 109.查询群内管理员列表
+## 查询多群内管理员列表
 ```
 用途：根据群ids查询各群内管理员列表，返回map<chatroom,List<AdminUsername>>
 ```
@@ -3812,7 +3793,7 @@ chatroom为空，"Empty chatroom." 返回空列表
 chatrooms为空，"Empty chatrooms."
 ```
 
-## 110.查询群内slave管理员列表
+## 查询群内slave管理员列表
 ```
 用途：根据群ids查询各群内slave管理员列表，
           返回map<chatroom,List<slaveAdminUsername>>
@@ -3842,7 +3823,7 @@ chatrooms为空，"Empty chatrooms."
 chatrooms为空，"Empty chatrooms."
 ```
 
-## 111.修改昵称
+## 修改昵称
 ```
 用途： 修改指定机机器人的昵称
 ```
@@ -3878,7 +3859,7 @@ logicId找到的设备为空，则"param error"
 logicId找到的设备状态为不是线上机器人，则显示"Invalid status logic id."
 ```
 
-## 112.修改头像
+## 修改头像
 ```
 用途:更换指定机器人的头像
 ```
@@ -3971,12 +3952,14 @@ logicId找到的设备状态为不是线上机器人，则显示"Invalid status 
 方法 `SunApiResponse validationFriend(String content, String username, String alias, String clickId)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | content | 是 | String|验证码|
 | username | 是 | String |要验证的微信id|
 | alias | 是 | String |要验证的微信号|
 |clickId|是|Integer|要验证的设备id|
+
 ```
 {   
   "content":"验证码",
@@ -3996,7 +3979,7 @@ result[{"code":0,"msg":"success"}]
 1.content为空，result[{"code":-1,"msg":"parm Error"}]
 ```
 
-## 115.两百人群发文本
+## 两百人群发文本
 ```
 用途:指定机器人发送群发好友文本信息，发送人数不能超过200。
 ```
@@ -4014,11 +3997,13 @@ result[{"code":0,"msg":"success"}]
 方法 `SunApiResponse broadcastText(Integer logicId, List<String> usernameList, String content)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | logicId | 是 | Integer|指定的机器人|
 | usernameList | 是 | String |要群发的好友列表|
 | content | 是 | String |要发送的文本内容|
+
 ```
 {    
 	"logicId":10019,
@@ -4041,7 +4026,7 @@ result[{"code":0,"msg":"success"}]
 5.usernameList群发的好友个数大于200,"Only 200 people are supported."
 ```
 
-## 116.两百人群发图片
+## 两百人群发图片
 ```
 用途:指定机器群发好友图片，发送人数不能超过200。
 ```
@@ -4059,11 +4044,13 @@ result[{"code":0,"msg":"success"}]
 方法 `SunApiResponse broadcastImage(Integer logicId, List<String> usernameList, String content)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | logicId | 是 | Integer|指定的机器人|
 | usernameList | 是 | String |要群发的好友列表|
 | content | 是 | String |要发送的语音地址|
+
 ```
 {    
 	"logicId":10019,
@@ -4086,7 +4073,7 @@ result[{"code":0,"msg":"success"}]
 5.usernameList群发的好友个数大于200,"Only 200 people are supported."
 ```
 
-## 117.两百人群发语音
+## 两百人群发语音
 ```
 用途:指定机器人群发好友语音，发送人数不能超过200。
 ```
@@ -4104,11 +4091,13 @@ result[{"code":0,"msg":"success"}]
 方法 `SunApiResponse broadcastVoice(Integer logicId, List<String> usernameList, String content)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | logicId | 是 | Integer|指定的机器人|
 | usernameList | 是 | String |要群发的好友列表|
 | content | 是 | String |要发送的语音地址|
+
 ```
 {    
 	"logicId":10019,
