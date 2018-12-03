@@ -87,7 +87,7 @@
 #### 85.[存在好友关系的机器人](#存在好友关系的机器人)
 #### 86.[回收群](#回收群)
 #### 87.[账号相关的x机器人](#账号相关的x机器人)
-#### 88.[封禁, 将该节点的状态置为封禁（下线）](#封禁, 将该节点的状态置为封禁（下线）)
+#### 88.[封禁](#封禁)
 #### 89.[封禁加原因](#封禁加原因)
 #### 90.[封禁加封禁操作人](#封禁加封禁操作人)
 #### 91.[发布报警内容](#发布报警内容)
@@ -3470,9 +3470,9 @@ usernameList和username为空，"robotnameList or username is empty"
 ```
 * 异常
 
-## 封禁, 将该节点的状态置为封禁（下线）
+## 封禁
 ```
-用途：将logicId的机器人置为封禁。reason为封禁的原因，manual为是否手动设置。过程是将获取logicId的机器人设备的状态不是BANNED_STATUS改为STATUS_BANED，将STATUS_MANAGED改为STATUS_UNMANAGE。如果logicId的机器人的类型slave,会进行群修复。插入这两条修改状态的数据，然后将修改影响的行数作为机器人下线接口的参数返回。
+用途： 将该节点的状态置为封禁（下线）。将logicId的机器人置为封禁。reason为封禁的原因，manual为是否手动设置。过程是将获取logicId的机器人设备的状态不是BANNED_STATUS改为STATUS_BANED，将STATUS_MANAGED改为STATUS_UNMANAGE。如果logicId的机器人的类型slave,会进行群修复。插入这两条修改状态的数据，然后将修改影响的行数作为机器人下线接口的参数返回。
 ```
 #### Http调用 
 地址 `bannedRobot`
