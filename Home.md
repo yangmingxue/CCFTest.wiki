@@ -276,7 +276,7 @@ sunChat为空或无效,{
  如果logicId>0、logicId查出的设备为空或设备不能够去执行任务都显示"abnormal robot."
 ```
 
-## 4.上传微信号关注的公众号列表
+## 上传微信号关注的公众号列表
 ```
 用途：上传所查logicId对应微信号关注的公众号列表
 ```
@@ -333,7 +333,7 @@ sunChat为空或无效,{
   logicId查出的设备为空,"No such logic id."
 ```
 
-## 6.个人号发送消息
+## 个人号发送消息
 ```
 用途：个人号logicId发送消息sunChat给好友,仅插入存在好友关系的目标任务
 ```
@@ -388,7 +388,7 @@ sunChat为空或无效,"Error: sunChat obj."
 没有addressList指定的好友在redis和他的联系人里都没有,那"No valid friend's relation."
 ```
 
-## 7.指定自由人发送消息
+## 指定自由人发送消息
 ```
 用途：指定自由人类型机器人logicId去发送群消息sunChat
 ```
@@ -439,7 +439,7 @@ logicId不是自由人类型的机器人,{
 }
 ```
 
-## 8.潜行号发送群消息
+## 潜行号发送群消息
 ```
 用途：潜行号发送群消息,存在潜行号则随机选择一个潜行号发送sunChat聊天消息,
 这里仅取addressList的第一个地址进行处理
@@ -570,7 +570,7 @@ sunChat为空或无效，"Error: sunChat obj."
 ```
 * 异常
 
-## 10.打包群发
+## 打包群发
 ```
 用途：将多个内容发送给指定群 packageId用来显示发送任务进度
 ```
@@ -1727,6 +1727,7 @@ result[
 方法 `SunApiResponse launchChatroom(LaunchChatroomStuff stuff);`
 参数
 stuff 启动群需要的物料
+
 |名称      |类型    |说明    |
 |:-------:|:-----:|:-----:|
 |founders |List<String>|创始人 一般指需要拉进来的客户|
@@ -3023,7 +3024,7 @@ result[
 
 * 异常
 
-## 84.群自我修复
+## 群自我修复
 ```
 用途: 指定群内机器人的master和slave个数保证在正常情况中，调用此接指定的所有群就恢复正常状态。
 ```
