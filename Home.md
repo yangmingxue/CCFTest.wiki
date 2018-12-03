@@ -287,7 +287,7 @@ sunChat为空或无效,{
 参数
 ```
 {
-	"logicId": 9037
+    "logicId": 9037
 }
 ```
 返回值
@@ -301,7 +301,7 @@ sunChat为空或无效,{
 ```
 * 异常
 ```
-  logicId查出的设备为空,"No such logic id."
+logicId查出的设备为空,"No such logic id."
 ```
 
 ## 关注微信公众号
@@ -315,8 +315,8 @@ sunChat为空或无效,{
 参数
 ```
 {
-	"logicId": 9037
-	"officalAccountUsername": "跟谁学公众号"
+    "logicId": 9037,
+    "officalAccountUsername": "跟谁学公众号"
 }
 ```
 返回值
@@ -330,7 +330,7 @@ sunChat为空或无效,{
 ```
 * 异常
 ```
-  logicId查出的设备为空,"No such logic id."
+logicId查出的设备为空,"No such logic id."
 ```
 
 ## 个人号发送消息
@@ -530,7 +530,6 @@ sunChat为空或无效，"Error: sunChat obj."
 参数
 ```
 {
-{
   "sunChatList": [
     {
       "weChatMsgType": 1,
@@ -655,8 +654,8 @@ sunChat为空或无效，"Error: sunChat obj."
 参数 
 ```
 {    
-        "content": "刚刚进来的家长，请按要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
-        "addressList": ["5162147909@chatroom","5162147908@chatroom","5162147907@chatroom"]
+    "content": "刚刚进来的家长，请按要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
+    "addressList": ["5162147909@chatroom","5162147908@chatroom","5162147907@chatroom"]
 }
 ```
 #### Dubbo调用
@@ -666,8 +665,8 @@ sunChat为空或无效，"Error: sunChat obj."
 参数
 ```
 {    
-        "content": "刚刚进来的家长，请按要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
-	    "addressList": ["5162147909@chatroom","5162147908@chatroom","5162147907@chatroom"]
+    "content": "刚刚进来的家长，请按要求转发哈！规定时间未完成审核任务的，将无法留群学习，遗憾孩子失去学习机会！",
+    "addressList": ["5162147909@chatroom","5162147908@chatroom","5162147907@chatroom"]
 }
 ```
 返回值 
@@ -675,8 +674,8 @@ sunChat为空或无效，"Error: sunChat obj."
 * 正常
 * 异常
 ```
-  （1）chatroomList为空，"Empty chatroom list."
-  （2）content为空或者内容长度大于等于2100，"Error: notice content."
+（1）chatroomList为空，"Empty chatroom list."
+（2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
 ## 批量修改群公告
@@ -708,6 +707,7 @@ sunChat为空或无效，"Error: sunChat obj."
 | content | 是 | String|群公告内容|
 | chatroomList | 是 | String |群队列|
 | packageId  | 是  | Long |用于显示任务发送的id|
+
 ```
 
 {
@@ -725,8 +725,8 @@ sunChat为空或无效，"Error: sunChat obj."
 * 正常
 * 异常
 ```
-  （1）chatroomList为空，"Empty chatroom list.")
-  （2）content为空或者内容长度大于等于2100，"Error: notice content."
+（1）chatroomList为空，"Empty chatroom list.")
+（2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
 ## 由Slave发送群公告
@@ -769,8 +769,8 @@ sunChat为空或无效，"Error: sunChat obj."
 * 正常
 * 异常
 ```
-   （1）chatroomList为空，"Empty chatroom list."
-   （2）content为空或者内容长度大于等于2100，"Error: notice content."
+（1）chatroomList为空，"Empty chatroom list."
+（2）content为空或者内容长度大于等于2100，"Error: notice content."
 ```
 
 ## 批量由Slave发送群公告
@@ -869,7 +869,8 @@ name或chatroomList为空 ,result[{"code":-1,"msg":"Empty param."}]
 
 参数 
 ```
-{    "content":"初一古诗词学习22班",
+{    
+     "content":"初一古诗词学习22班",
      "chatroomList": ["11682133143@chatroom"]]
 }
 ```
@@ -902,8 +903,7 @@ chatroomList为空,result[{"code":-1,"msg":"Empty chatroom list."}]
 content无效,名字为空或是名字字节数大于32，Emoji替换为2个汉字）     
 result[{"code":-1,"msg":"Error: name."}]
 获取群为空或者不是能取任务的机器人或不是master机器人，"Owner is not valid master."
-群主不在此群内，"Wrong data, roomowner does not in member list.");
-        
+群主不在此群内，"Wrong data, roomowner does not in member list.");       
 ```
 
 ## 踢人，会过滤踢可用机器人的请求
@@ -966,10 +966,12 @@ chatroom里面找不到群主      result[{"code":-1,"msg":"Can't find chatroom.
 #### Dubbo调用
 方法 `SunApiResponse kickMembers(List<String> usernameList, String chatroom)`
 参数
+
 | 名称        | 必填           | 类型  | 说明   |
 |:-----------: |:-------------: | :-----:|:-----:|
 | usernameList | 是 | String|要被踢出群的人微信号列表|
 | chatroom | 是 | String |要踢多人的群号|
+
 ```
 {    
      "usernameList":["wxid_b461wje4zur822","wxid_6u0t06k4dh9u21"],
@@ -1008,8 +1010,8 @@ result[{"code":-1,"msg":"Roomowner isn\u0027t an available robot."}]
 |:-------:|:------:|:-----:|:-----:|
 |username |是      |String |要转让给的目标人的username|
 |chatroom |是      |String |String|要转让的目标群|
-```
 
+```
 {    
         "username":"wxid_70u2tnmo0yx122",
         "chatroom":"8560353577@chatroom"
@@ -1045,11 +1047,13 @@ result[{"code":-1,"msg":"parm Error"}]
 方法 `SunApiResponse manage(String chatroom, Integer xLogicId, Integer unit)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | chatroom | 是 | String|目标群|
 | xLogicId | 是 | Integer |群中x机器人|
 | unit | 是 | Integer |客户单元|
+
 ```
 { 
         "chatroom":"12001119204@chatroom",
@@ -1166,7 +1170,7 @@ result[{"code":-1,"msg":"parm Error"}]
 参数 
 ```
 {    
- "chatroomList": ["5162147909@chatroom","5162147945@chatroom"]
+     "chatroomList": ["5162147909@chatroom","5162147945@chatroom"]
 }
 ```
 #### Dubbo调用
@@ -1176,7 +1180,7 @@ result[{"code":-1,"msg":"parm Error"}]
 参数
 ```
 {    
- "chatroomList": ["5162147909@chatroom","5162147945@chatroom"]
+     "chatroomList": ["5162147909@chatroom","5162147945@chatroom"]
 }
 ```
 返回值 
@@ -1387,9 +1391,7 @@ result[{"code":0,"msg":"success",
 参数
 ```
 {    
-"chatroomList"[
-    "5460049659@chatroom"
-  ]
+    "chatroomList"["5460049659@chatroom"]
 }
 ```
 返回值 
@@ -3177,9 +3179,9 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 参数
 ```
 {    
- "logicId":21096,
-  "desc":"名师课程限时0元报名学习】\n<U+1F514>提分专家梦亚老师自创【初中数学高效解题法】，已帮助众多孩子实现了数学成绩的新突破。\n⚡不管孩子是80分，是100分，还是110分，跟着梦亚学数学，相信成绩都会有质的变化。\n【点下方地址，添加助教进群学习】\nhttps://w.url.cn/s/AxnaPcj",
- "imgUrls":
+    "logicId":21096,
+    "desc":"名师课程限时0元报名学习】\n<U+1F514>提分专家梦亚老师自创【初中数学高效解题法】，已帮助众多孩子实现了数学成绩的新突破。\n⚡不管孩子是80分，是100分，还是110分，跟着梦亚学数学，相信成绩都会有质的变化。\n【点下方地址，添加助教进群学习】\nhttps://w.url.cn/s/AxnaPcj",
+    "imgUrls":
   [
     "http://img.gsxservice.com/86191004_0wwfitrn.jpeg",
     "http://img.gsxservice.com/86191007_sj2z2i7b.jpeg",
@@ -3217,12 +3219,14 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 方法 `SunApiResponse timeLineCard(Integer logicId, String desc, String imgUrl, String xml, Long packageId)`
 
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | logicId | 是 | String| 目标机器人|
 | desc | 是 | String |要发送的朋友圈文案|
 | imgUrl | 是 | String |要发的图片地址|
 | xml|是|卡片内容||
+
 返回值 
 
 * 正常
@@ -3239,12 +3243,14 @@ logicId查到的设备不是在线机器人状态，"Invalid status logic id."
 
 参数
 参数
+
 | 名称           | 必填           | 类型  | 说明   |
 | :-----------: |:-------------: |:-----:|:-----:|
 | logicId | 是 | String| 目标机器人|
 | desc | 是 | String |要发送的朋友圈文案|
 | imgUrl | 是 | String |要发的图片地址|
 | xml|是|String|卡片内容|
+
 返回值 
 
 * 正常
